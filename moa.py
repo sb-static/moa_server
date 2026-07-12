@@ -31,14 +31,14 @@ import uuid
 from dataclasses import dataclass
 from typing import Any, AsyncIterator, Callable, Dict, List, Optional
 
-from .config import (
+from config import (
     DEFAULT_AGGREGATOR_MODEL,
     DEFAULT_MAX_TOKENS,
     DEFAULT_REFERENCE_MODELS,
     DEFAULT_TEMPERATURE,
 )
-from .models import Completion, OpenAIChatModel
-from .logging_utils import format_json_for_log, get_logger
+from models import Completion, OpenAIChatModel
+from logging_utils import format_json_for_log, get_logger
 
 
 @dataclass
