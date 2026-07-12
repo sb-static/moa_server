@@ -29,7 +29,7 @@ import re
 from dataclasses import dataclass
 from typing import Any, AsyncIterator, Dict, List, Optional
 
-from .logging_utils import format_json_for_log, get_logger
+from logging_utils import format_json_for_log, get_logger
 
 try:  # Keep import lazy-friendly for environments before requirements install.
     from openai import AsyncOpenAI  # type: ignore
